@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boumelkha Construct - Travaux de Construction btp</title>
+    <style>
+        :root {
+            --primary: #1a365d;
+            --accent: #c5a880;
+            --light: #f7f9fa;
+            --dark: #2d3748;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 15px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        header img {
+            max-width: 250px;
+            height: auto;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(15, 43, 72, 0.85), rgba(15, 43, 72, 0.85)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=1200') no-repeat center center/cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--accent);
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 10px auto;
+        }
+
+        .hero small {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .services {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .services h2 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .services h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: var(--accent);
+            margin: 10px auto 0 auto;
+        }
+
+        .service-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+            border-left: 5px solid var(--accent);
+            text-align: left;
+        }
+
+        .service-box h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .gallery {
+            padding: 40px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .gallery h2 {
+            color: var(--primary);
+            margin-bottom: 30px;
+        }
+
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            text-align: center;
+            background: var(--light);
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .gallery-item img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .gallery-item p {
+            margin: 8px 0 0 0;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 1000;
+            font-size: 1.1rem;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #128c7e;
+        }
+
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="img/BC-logo.png.png" alt="Boumelkha Construct" onerror="this.src='img/BC-logo.jpg'; this.onerror=function(){this.src='img/BC-logo.jpeg';}">
+    </header>
+
+    <section class="hero">
+        <h1>BOUMELKHA CONSTURCTION</h1>
+        <p>Travaux de Construcion tTout Corps d'État (btp), Rénovation et Finitions de Haute Qualité.</p>
+        <small>KHENIFRA  |  MOROCCO</small>
+    </section>
+
+    <section class="services">
+        <h2>Nos Services</h2>
+        
+        <div class="service-box">
+            <h3>🧱 Travaux de Construction (btp)</h3>
+            <p>Construction complète de maisons et bâtiments. Gros œuvres, maçonnerie, béton armé, du terrassement jusqu'à la remise des clés.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>✨ Rénovation & Réhabilitation</h3>
+            <p>Modernisation et rénovation totale de maisons anciennes, appartements et villas. Reconstruction et aménagement sur mesure.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>🎨 Finitions Fines & Peinture Vénitienne</h3>
+            <p>Travaux de finitions haut de gamme : Enduit, plâtre moderne, pose de carrelage, et application de peintures décoratives (Stucco, Vénitien).</p>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Notre Galerie de Travaux</h2>
+        <div class="gallery-container">
+            
+            <div class="gallery-item">
+                <img src="img/BC-logo6.png.jpg" alt="Peinture Vénitienne" onerror="this.src='img/peinture1.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=500';}">
+                <img src="img/BC-logo5.png.jpg" alt="Peinture Vénitienne" onerror="this.src='img/peinture1.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=500';}">   
+                <img src="img/BC-logo4.png.jpg" alt="Peinture Vénitienne" onerror="this.src='img/peinture1.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=500';}">
+                <p>Peinture Vénitienne</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="img/BC-logo2.png.jpg" alt="Travaux de Construction" onerror="this.src='img/peinture2.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500';}">
+                <img src="img/BC-logo3.png.jpg" alt="Travaux de Construction" onerror="this.src='img/peinture2.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500';}">
+                <img src="img/bc.png.jpg" alt="Travaux de Construction" onerror="this.src='img/peinture2.jpg'; this.onerror=function(){this.src='https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500';}">
+                <p>Construction & Gros Œuvres</p>
+            </div>
+
+        </div>
+    </section>
+
+    <a href="https://wa.me/212648168790" class="whatsapp-btn" target="_blank">
+        Contactez-nous on WhatsApp
+    </a>
+
+    <footer>
+        <p>&copy; 2026 BOUMELKHA CONSTRUCT. Tous droits réservés.</p>
+        <p>Professionnalisme et Qualité au service de vos projets.</p>
+    </footer>
+
+</body>
+</html>
